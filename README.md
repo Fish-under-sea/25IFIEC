@@ -1,20 +1,17 @@
-> **⏸️ 暂停维护** · 最近提交：2026-04-30（约 5 个月前）
->
-> 班级信息仓库，名单或项目清单有更新时才会变更。
-
 <div align="center">
 
 # 25IFIEC
 
-**Shenzhen City Polytechnic — 2025 Intelligent Founders Innovation Experimental Class**
-
-深圳城市职业学院 · 25 级「智能·创造者创新实验班」
-
-![Education](https://img.shields.io/badge/类型-班级信息仓库-0d3b6e?style=flat-square) ![Projects](https://img.shields.io/badge/项目清单-16%20个-22d3ee?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
-
 **简体中文** · [English](README.en.md)
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3%20%C2%B7%20%E5%AE%9E%E9%AA%8C%E7%8F%AD%E9%A1%B9%E7%9B%AE-6e7681?style=flat-square) ![Education](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E7%8F%AD%E7%BA%A7%E4%BF%A1%E6%81%AF%E4%BB%93%E5%BA%93-0d3b6e?style=flat-square) ![Projects](https://img.shields.io/badge/%E9%A1%B9%E7%9B%AE%E6%B8%85%E5%8D%95-16%20%E4%B8%AA-22d3ee?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+**深圳城市职业学院 · 25 级「智能·创造者创新实验班」班级信息与学生项目清单**
+
 </div>
+
+> [!WARNING]
+> **维护状态：已归档 · 实验班项目（Archived · 25IFIEC）** — 深圳城市职业学院 25 级「智能·创造者创新实验班」课程/参赛留档项目，现已只读归档。核心主力项目请见 [Fish-under-sea 主页](https://github.com/Fish-under-sea)。
 
 ---
 
